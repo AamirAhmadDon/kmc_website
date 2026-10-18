@@ -1,0 +1,126 @@
+# Keep this public repository code-only:
+# - Exclude local environments and generated Python artifacts.
+# - Exclude scraped source data, database exports, and downloaded media.
+# - Exclude operating-system and editor files unrelated to the project.
+
+# ---- Python bytecode ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Python build artifacts ----
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ---- Compiled extensions ----
+*.so
+*.pyd
+
+# ---- Coverage and tests ----
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# ---- Type checking and lint ----
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.env/
+env.bak/
+venv.bak/
+
+# ---- Environment files and credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ---- Scraped data: contains personal information; never commit ----
+website-contents.csv
+*.csv
+data/
+
+# Database exports and backups. Keep source schema files under sql/ trackable.
+*.sql
+!sql/
+!sql/*.sql
+!sql/**/*.sql
+*.sql.gz
+*.dump
+*.backup
+
+# Tabular, serialized, and binary data exports
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.pickle
+
+# Do not ignore JSON globally; projects may need JSON configuration.
+
+# Downloaded media and attachments
+media/
+downloads/
+attachments/
+
+# ---- Logs ----
+*.log
+logs/
+npm-debug.log*
+
+# ---- IDE and editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- macOS ----
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- Windows ----
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---- Linux desktop environments ----
+.directory
+.Trash-*
+
+# ---- Temporary and scratch files ----
+*.tmp
+*.temp
+*.bak
+*.orig
+scratch/
+sandbox/
+tmp/
+temp/
+.cache/
